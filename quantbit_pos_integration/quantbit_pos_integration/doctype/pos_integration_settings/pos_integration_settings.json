@@ -1,6 +1,5 @@
 {
  "actions": [],
- "allow_bulk_edit": 1,
  "allow_rename": 1,
  "creation": "2026-06-29 12:58:57.204606",
  "doctype": "DocType",
@@ -16,7 +15,9 @@
   "api_access_tab",
   "username",
   "column_break_e2dq",
-  "password"
+  "password",
+  "section_break_otdv",
+  "url"
  ],
  "fields": [
   {
@@ -76,13 +77,22 @@
   {
    "fieldname": "column_break_e2dq",
    "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_otdv",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "url",
+   "fieldtype": "Data",
+   "label": "Current URL"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-06-29 17:52:14.516615",
+ "modified": "2026-07-01 18:31:36.496041",
  "modified_by": "Administrator",
  "module": "Quantbit POS Integration",
  "name": "POS Integration Settings",

@@ -106,7 +106,8 @@ def sync_menu_items():
                 "stock_uom": "Nos",
                 "is_stock_item": 1,
                 "description": row.get("description") or item_code,
-                "custom_ipos_item_code": item_code
+                "custom_ipos_item_code": item_code,
+                "gst_hsn_code":"999900"
             })
 
             item.flags.ignore_permissions = True

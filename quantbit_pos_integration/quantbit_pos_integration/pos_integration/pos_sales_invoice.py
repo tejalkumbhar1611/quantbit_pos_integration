@@ -13,7 +13,7 @@ PASSWORD = "52061579230ac8de6b-3243-11f1-9"
 
 
 # --------------------------------------------------------------------
-# FETCH SALES
+# FETCH SALES.
 # --------------------------------------------------------------------
 def fetch_sales(from_date, to_date):
     settings = frappe.get_cached_doc("POS Integration Settings")

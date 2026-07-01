@@ -257,7 +257,9 @@ app_license = "mit"
 # ignore_translatable_strings_from = []
 
 scheduler_events = {
-    "hourly": [
-        "quantbit_pos_integration.quantbit_pos_integration.pos_integration.pos_sales_invoice.hourly_sales_sync"
-    ]
+    "cron": {
+        "*/1 * * * *": [
+            "quantbit_pos_integration.quantbit_pos_integration.pos_integration.pos_data_post.post_data_to_pos",
+        ]
+    }
 }
