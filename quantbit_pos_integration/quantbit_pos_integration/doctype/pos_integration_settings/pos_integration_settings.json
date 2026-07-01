@@ -1,0 +1,108 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-06-29 12:58:57.204606",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "hotel_information_section",
+  "hotel_code",
+  "selling_settings_section",
+  "default_walk_in_customer",
+  "column_break_noad",
+  "invoice_sync_frequency",
+  "api_access_tab",
+  "username",
+  "column_break_e2dq",
+  "password"
+ ],
+ "fields": [
+  {
+   "fieldname": "default_walk_in_customer",
+   "fieldtype": "Link",
+   "label": "Default Walk In Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "selling_settings_section",
+   "fieldtype": "Section Break",
+   "label": "Selling Settings"
+  },
+  {
+   "fieldname": "column_break_noad",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Select how frequently the system should synchronize sales invoices from the POS system to ERPNext",
+   "fieldname": "invoice_sync_frequency",
+   "fieldtype": "Int",
+   "label": "Invoice Sync Frequency(In Minutes)"
+  },
+  {
+   "fieldname": "hotel_information_section",
+   "fieldtype": "Section Break",
+   "label": "Hotel Information"
+  },
+  {
+   "fieldname": "hotel_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Hotel Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "api_access_tab",
+   "fieldtype": "Tab Break",
+   "label": "API Access"
+  },
+  {
+   "fieldname": "username",
+   "fieldtype": "Data",
+   "label": "Username"
+  },
+  {
+   "fieldname": "password",
+   "fieldtype": "Data",
+   "label": "Password"
+  },
+  {
+   "fieldname": "column_break_e2dq",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-06-29 17:52:14.516615",
+ "modified_by": "Administrator",
+ "module": "Quantbit POS Integration",
+ "name": "POS Integration Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

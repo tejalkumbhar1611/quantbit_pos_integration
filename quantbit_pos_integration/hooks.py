@@ -256,3 +256,8 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+scheduler_events = {
+    "hourly": [
+        "quantbit_pos_integration.quantbit_pos_integration.pos_integration.pos_sales_invoice.hourly_sales_sync"
+    ]
+}
